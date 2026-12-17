@@ -1,0 +1,11 @@
+order_id,product_category,product_name,price,quantity,rating,payment_method
+1001,Electronics,Wireless Mouse,799,2,4.5,UPI
+1002,Stationery,Spiral Notebook,120,5,4.2,Cash
+1003,Electronics,USB-C Cable,399,3,4.0,Card
+1004,Home,Desk Lamp,1299,1,4.8,UPI
+1005,Stationery,Gel Pen Set,150,4,,UPI
+1006,Electronics,Bluetooth Earbuds,1999,1,4.6,Card
+1007,Home,Ceramic Mug,299,3,3.9,Cash
+1008,Stationery,Sticky Notes,90,6,4.1,UPI
+1009,Electronics,Wireless Mouse,799,2,4.5,UPI
+1010,Home,Storage Organizer,649,2,,Card
